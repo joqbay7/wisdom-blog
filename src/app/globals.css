@@ -1,26 +1,56 @@
 @import "tailwindcss";
+@import "./buttons.css";
 
+
+/* Paleta ultra-moderna fintech/startup */
 :root {
-  --background: #ffffff;
+  --background: linear-gradient(135deg, #181c24 0%, #23283a 100%); /* gradiente escuro */
+  --surface: rgba(35,40,58,0.7); /* glassmorphism */
+  --foreground: #f4f4f5; /* texto principal */
+  --text-subtle: #a1a1aa;
+  --gold: #e3c770; /* dourado discreto */
+  --accent: #00ffd0; /* verde-limão neon */
+  --accent-alt: #7b61ff; /* roxo neon */
+  --border: #23283a;
+  --glass-blur: 16px;
+}
+
+/* Cores para modo claro */
+.light {
+  --background: linear-gradient(135deg, #f4f4f5 0%, #e5e7eb 100%);
+  --surface: rgba(255,255,255,0.7);
   --foreground: #171717;
+  --text-subtle: #52525b;
+  --gold: #e3c770;
+  --accent: #00ffd0;
+  --accent-alt: #7b61ff;
+  --border: #e5e7eb;
+  --glass-blur: 12px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Cores para modo escuro */
+.dark {
+  --background: linear-gradient(135deg, #181c24 0%, #23283a 100%);
+  --surface: rgba(35,40,58,0.7);
+  --foreground: #f4f4f5;
+  --text-subtle: #a1a1aa;
+  --gold: #e3c770;
+  --accent: #00ffd0;
+  --accent-alt: #7b61ff;
+  --border: #23283a;
+  --glass-blur: 16px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter, Arial, Helvetica, sans-serif);
+}
+
+.glass {
+  background: var(--surface);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border-radius: 1.25rem;
+  border: 1px solid var(--border);
 }
