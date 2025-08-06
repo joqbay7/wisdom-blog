@@ -1,0 +1,26 @@
+# Tipo: Breve descrição das mudanças (máx 50 caracteres)
+#
+# Descrição detalhada das mudanças (opcional, quebrar linha em 72 caracteres)
+#
+# Tipos de commit válidos:
+# feat:     Nova funcionalidade
+# fix:      Correção de bug
+# docs:     Mudanças na documentação
+# style:    Mudanças que não afetam o significado do código (espaços, formatação, etc)
+# refactor: Mudança de código que não corrige bug nem adiciona funcionalidade
+# perf:     Mudança de código que melhora performance
+# test:     Adição ou correção de testes
+# chore:    Mudanças no processo de build ou ferramentas auxiliares
+# ci:       Mudanças nos arquivos de configuração de CI
+# build:    Mudanças que afetam o sistema de build ou dependências externas
+# revert:   Reverte um commit anterior
+#
+# Exemplo:
+# feat: adiciona sistema de autenticação de usuários
+#
+# - Implementa login com email/senha
+# - Adiciona middleware de autenticação
+# - Cria páginas de login e registro
+# - Integra com JWT para sessões
+#
+# Closes #123
