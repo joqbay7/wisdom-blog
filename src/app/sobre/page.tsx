@@ -1,7 +1,9 @@
 
+
 "use client";
 import React, { useRef, useState } from 'react';
 import { Heart, BookOpen, Briefcase, Target, Users, Award } from 'lucide-react';
+import Link from "next/link";
 
 export default function SobrePage() {
   return (
@@ -230,13 +232,13 @@ export default function SobrePage() {
               >
                 Entre em Contato
               </a>
-              <a 
+              <Link 
                 href="/"
                 className="bg-wisdom-500 text-white px-8 py-4 rounded-lg font-semibold hover:bg-wisdom-600 transition-colors focus:outline-none focus:ring-2 focus:ring-wisdom-500 focus:ring-offset-2"
                 aria-label="Voltar para a Home do Blog"
               >
                 Explore o Blog
-              </a>
+              </Link>
             </div>
           </div>
         </div>

@@ -1,12 +1,37 @@
 {
   "name": "blog-sabedoria",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "description": "Blog cristão Next.js ultra-moderno, premium, responsivo, com dark/light, glass, dourado, neon, acessibilidade e SEO avançado.",
+  "author": "Julio (joqbay)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joqbay/blog-sabedoria.git"
+  },
+  "homepage": "https://blog-sabedoria.vercel.app/",
+  "bugs": {
+    "url": "https://github.com/joqbay/blog-sabedoria/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "blog",
+    "cristão",
+    "premium",
+    "glassmorphism",
+    "dark-mode",
+    "neon",
+    "acessibilidade",
+    "seo",
+    "typescript"
+  ],
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev --turbo",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "analyze": "ANALYZE=true next build"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.0",

@@ -1,9 +1,44 @@
 "use client";
+
 import Image from "next/image";
-import React from "react";
+import React, { useState } from "react";
 import { Mail, Star } from "lucide-react";
 
 export default function ContatoPage() {
+  const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState("");
+  const [error, setError] = useState("");
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setForm({ ...form, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoading(true);
+    setSuccess("");
+    setError("");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      const data = await res.json();
+      if (res.ok) {
+        setSuccess("Mensagem enviada com sucesso! Obrigado pelo contato.");
+        setForm({ name: "", email: "", message: "" });
+      } else {
+        setError(data.error || "Erro ao enviar mensagem.");
+      }
+    } catch {
+      setError("Erro ao enviar mensagem.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <main className="bg-main text-text min-h-screen" tabIndex={-1} id="main-content">
       {/* Hero Section */}
@@ -18,8 +53,46 @@ export default function ContatoPage() {
               Fale Conosco
             </h1>
             <p className="text-lg text-text-subtle mb-8 max-w-2xl mx-auto leading-relaxed">
-              Dúvidas, sugestões ou parcerias? Em breve, um formulário estará disponível. Enquanto isso, envie um e-mail para <a href="mailto:contato@blogsabedoria.com" className="underline text-accent hover:text-gold focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2" aria-label="Enviar e-mail para contato@blogsabedoria.com">contato@blogsabedoria.com</a>.
+              Dúvidas, sugestões ou parcerias? Preencha o formulário abaixo ou envie um e-mail para <a href="mailto:contato@blogsabedoria.com" className="underline text-accent hover:text-gold focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2" aria-label="Enviar e-mail para contato@blogsabedoria.com">contato@blogsabedoria.com</a>.
             </p>
+            <form onSubmit={handleSubmit} className="bg-surface rounded-lg shadow-lg p-6 flex flex-col gap-4 max-w-xl mx-auto">
+              <input
+                type="text"
+                name="name"
+                placeholder="Seu nome (opcional)"
+                className="px-4 py-2 rounded border border-accent bg-main text-text focus:outline-none focus:ring-2 focus:ring-accent"
+                value={form.name}
+                onChange={handleChange}
+                autoComplete="name"
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="Seu e-mail*"
+                className="px-4 py-2 rounded border border-accent bg-main text-text focus:outline-none focus:ring-2 focus:ring-accent"
+                value={form.email}
+                onChange={handleChange}
+                required
+                autoComplete="email"
+              />
+              <textarea
+                name="message"
+                placeholder="Sua mensagem*"
+                className="px-4 py-2 rounded border border-accent bg-main text-text focus:outline-none focus:ring-2 focus:ring-accent min-h-[100px]"
+                value={form.message}
+                onChange={handleChange}
+                required
+              />
+              <button
+                type="submit"
+                className="bg-accent text-main font-semibold px-6 py-2 rounded hover:bg-gold transition disabled:opacity-60"
+                disabled={loading}
+              >
+                {loading ? "Enviando..." : "Enviar"}
+              </button>
+              {success && <p className="text-green-600 text-sm mt-2">{success}</p>}
+              {error && <p className="text-red-600 text-sm mt-2">{error}</p>}
+            </form>
           </div>
         </div>
         {/* Ilustração hero */}
@@ -51,4 +124,4 @@ export default function ContatoPage() {
       </header>
     </main>
   );
-}
+ }
