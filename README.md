@@ -54,8 +54,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/joqbay/blog-sabedoria.git
-   cd blog-sabedoria
+   git clone https://github.com/joqbay7/wisdom-blog.git
+   cd wisdom-blog
    ```
 
 2. **Install dependencies**
@@ -109,7 +109,7 @@ npm run analyze
 ## 📁 Project Structure
 
 ```
-blog-sabedoria/
+wisdom-blog/
 ├── public/                    # Static assets
 │   ├── images/               # Blog images
 │   ├── *.svg                 # Illustrations and icons
@@ -183,7 +183,7 @@ featured: true | false
 2. Configure environment variables (if needed)
 3. Automatic deploy on every push to main branch
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/joqbay/blog-sabedoria)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/joqbay7/wisdom-blog)
 
 ### Other Platforms
 
@@ -258,8 +258,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Julio (joqbay)**
-- GitHub: [@joqbay](https://github.com/joqbay)
+**Julio (joqbay7)**
+- GitHub: [@joqbay7](https://github.com/joqbay7)
 - Email: [contact@blog-sabedoria.com](mailto:contact@blog-sabedoria.com)
 
 ## 🙏 Acknowledgments
@@ -276,6 +276,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **[⬆ Back to top](#-wisdom-blog)**
 
-Made with ❤️ and ☕ by [Julio](https://github.com/joqbay)
+Made with ❤️ and ☕ by [Julio](https://github.com/joqbay7)
 
 </div>

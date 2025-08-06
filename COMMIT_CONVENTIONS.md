@@ -1,61 +1,61 @@
-# Convenções de Commit
+# Commit Conventions
 
-Este projeto segue as [Conventional Commits](https://www.conventionalcommits.org/) para manter um histórico claro e organizado.
+This project follows [Conventional Commits](https://www.conventionalcommits.org/) to maintain a clear and organized history.
 
-## Formato
+## Format
 
 ```
-<tipo>[escopo opcional]: <descrição>
+<type>[optional scope]: <description>
 
-[corpo opcional]
+[optional body]
 
-[rodapé opcional]
+[optional footer]
 ```
 
-## Tipos
+## Types
 
-- **feat**: Nova funcionalidade
-- **fix**: Correção de bug
-- **docs**: Mudanças na documentação
-- **style**: Formatação, ponto e vírgula, etc (sem mudança de código)
-- **refactor**: Refatoração de código
-- **perf**: Melhoria de performance
-- **test**: Adição ou correção de testes
-- **chore**: Tarefas de manutenção, configuração, etc
-- **ci**: Mudanças de CI/CD
-- **build**: Mudanças no sistema de build
+- **feat**: New feature
+- **fix**: Bug fix
+- **docs**: Documentation changes
+- **style**: Formatting, semicolons, etc (no code change)
+- **refactor**: Code refactoring
+- **perf**: Performance improvement
+- **test**: Adding or fixing tests
+- **chore**: Maintenance tasks, configuration, etc
+- **ci**: CI/CD changes
+- **build**: Build system changes
 
-## Exemplos
+## Examples
 
 ```bash
-feat: adiciona página de contato
-fix: corrige erro de validação no formulário
-docs: atualiza README com instruções de instalação
-style: aplica formatação prettier
-refactor: reorganiza estrutura de componentes
-perf: otimiza carregamento de imagens
-test: adiciona testes para componente Header
-chore: atualiza dependências do projeto
+feat: add contact page
+fix: resolve form validation error
+docs: update README with installation instructions
+style: apply prettier formatting
+refactor: reorganize component structure
+perf: optimize image loading
+test: add tests for Header component
+chore: update project dependencies
 ```
 
-## Comandos Git Úteis
+## Useful Git Commands
 
 ```bash
-# Status do repositório
+# Repository status
 git status
 
-# Adicionar arquivos
+# Add files
 git add .
 
-# Commit com mensagem
-git commit -m "tipo: descrição"
+# Commit with message
+git commit -m "type: description"
 
-# Ver histórico
+# View history
 git log --oneline
 
-# Ver diferenças
+# View differences
 git diff
 
-# Push para remote
+# Push to remote
 git push origin main
 ```

@@ -1,26 +1,26 @@
-# Tipo: Breve descrição das mudanças (máx 50 caracteres)
+# Type: Brief description of changes (max 50 characters)
 #
-# Descrição detalhada das mudanças (opcional, quebrar linha em 72 caracteres)
+# Detailed description of changes (optional, wrap at 72 characters)
 #
-# Tipos de commit válidos:
-# feat:     Nova funcionalidade
-# fix:      Correção de bug
-# docs:     Mudanças na documentação
-# style:    Mudanças que não afetam o significado do código (espaços, formatação, etc)
-# refactor: Mudança de código que não corrige bug nem adiciona funcionalidade
-# perf:     Mudança de código que melhora performance
-# test:     Adição ou correção de testes
-# chore:    Mudanças no processo de build ou ferramentas auxiliares
-# ci:       Mudanças nos arquivos de configuração de CI
-# build:    Mudanças que afetam o sistema de build ou dependências externas
-# revert:   Reverte um commit anterior
+# Valid commit types:
+# feat:     New feature
+# fix:      Bug fix
+# docs:     Documentation changes
+# style:    Changes that don't affect code meaning (whitespace, formatting, etc)
+# refactor: Code change that neither fixes a bug nor adds a feature
+# perf:     Code change that improves performance
+# test:     Adding or fixing tests
+# chore:    Changes to build process or auxiliary tools
+# ci:       Changes to CI configuration files
+# build:    Changes affecting build system or external dependencies
+# revert:   Reverts a previous commit
 #
-# Exemplo:
-# feat: adiciona sistema de autenticação de usuários
+# Example:
+# feat: add user authentication system
 #
-# - Implementa login com email/senha
-# - Adiciona middleware de autenticação
-# - Cria páginas de login e registro
-# - Integra com JWT para sessões
+# - Implement email/password login
+# - Add authentication middleware
+# - Create login and register pages
+# - Integrate JWT for sessions
 #
 # Closes #123
